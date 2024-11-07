@@ -1,4 +1,4 @@
-%bcond_with tests
+%bcond_without tests
 
 %if %{defined rhel}
 # The cli and ghostwriter extras require black, which is not currently in
@@ -27,7 +27,7 @@
 
 Name:           python-hypothesis
 Version:        6.104.2
-Release:        8%{?dist}
+Release:        9%{?dist}
 Summary:        Library for property based testing
 
 License:        MPL-2.0
@@ -142,6 +142,9 @@ k=""
 
 
 %changelog
+* Thu Nov 07 2024 Joel Capitao <jcapitao@redhat.com> - 6.104.2-9
+- Enable tests
+
 * Tue Nov 05 2024 Joel Capitao <jcapitao@redhat.com> - 6.104.2-8
 - Disable tests
 
